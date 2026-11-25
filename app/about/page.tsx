@@ -3,7 +3,7 @@ import Navbar from "@/app/components/Navbar";
 import Link from "next/link";
 import Footer from "@/app/components/Footer";
 
-export const metadata = { title: "About — Victoria Morgan" };
+export const metadata = { title: "About — Oris Morgan" };
 
 const SKILLS = [
   {
@@ -24,7 +24,7 @@ const SKILLS = [
 ];
 
 const STORY =
-  "I’m Victoria, a visual designer who brings ideas to life through branding, UI/UX, editorial, and interactive design. I’m drawn to bold concepts, strong typography, and thoughtful details that make digital experiences feel expressive and easy to use.";
+  "I’m Oris, a visual designer who brings ideas to life through branding, UI/UX, editorial, and interactive design. I’m drawn to bold concepts, strong typography, and thoughtful details that make digital experiences feel expressive and easy to use.";
 
 const STRENGTHS = [
   { label: "Visual Direction", desc: "Branding, typography, and editorial design" },
@@ -95,7 +95,7 @@ export default function About() {
             Product Designer
           </h1>
           <p className="font-sans font-light text-[13px] md:text-[17px] leading-[21px] md:leading-[27px] mb-8 text-ink/80">
-            I&apos;m Victoria Morgan, a UI/UX designer and developer creating concept-led digital
+            I&apos;m Oris Morgan, a UI/UX designer and developer creating concept-led digital
             experiences with clean systems, strong typography, and thoughtful interaction. I
             design in Figma and bring ideas to life with HTML/CSS/JavaScript.
           </p>
@@ -111,7 +111,7 @@ export default function About() {
 
         {/* Right — photo, flush to right padding edge on desktop; scales with the window (same 520 × 580 proportions) so it never pushes past the edge on tablets */}
         <div className="relative w-full max-w-[320px] h-[360px] md:w-[min(520px,42vw)] md:h-[min(580px,46.8vw)] md:shrink-0 md:max-w-none md:mr-[-65px]">
-          <Image src="/image-me.png" alt="Victoria Morgan" fill className="object-contain md:object-right" />
+          <Image src="/image-me.png" alt="Oris Morgan" fill className="object-contain md:object-right" />
         </div>
       </section>
 

@@ -18,7 +18,7 @@ const spartan = League_Spartan({ subsets: ["latin"], weight: ["500", "600", "700
 const poppins = Poppins({ subsets: ["latin"], weight: ["300", "400", "500", "600"], variable: "--font-poppins" });
 
 export const metadata = {
-  title: "The Pastel Stop — Victoria Morgan",
+  title: "The Pastel Stop — Oris Morgan",
   description:
     "A lifestyle and community platform combining editorial storytelling, seasonal design and shared experiences for every version of her.",
 };

@@ -9,7 +9,7 @@ import SectionNav from "@/app/components/SectionNav";
 import CaseSummary from "@/app/components/CaseSummary";
 
 export const metadata = {
-  title: "Style Nova — Victoria Morgan",
+  title: "Style Nova — Oris Morgan",
   description:
     "Style Nova is an interactive fashion game redesigned with stronger storytelling, expanded choices, and a more engaging mobile experience.",
 };

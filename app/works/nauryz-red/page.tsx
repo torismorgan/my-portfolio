@@ -9,7 +9,7 @@ import CaseSummary from "@/app/components/CaseSummary";
 import FeedbackLoop from "@/app/components/FeedbackLoop";
 
 export const metadata = {
-  title: "Nauryz Red — Victoria Morgan",
+  title: "Nauryz Red — Oris Morgan",
   description:
     "A typography-led concept website exploring how one typeface can become an entire visual language.",
 };

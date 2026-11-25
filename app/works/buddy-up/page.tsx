@@ -10,7 +10,7 @@ import CaseSummary from "@/app/components/CaseSummary";
 import FeedbackLoop from "@/app/components/FeedbackLoop";
 
 export const metadata = {
-  title: "Buddy Up — Victoria Morgan",
+  title: "Buddy Up — Oris Morgan",
   description:
     "Buddy Up is a social fitness app redesigned around one insight: starting, or starting again, feels like a big step, and it’s easier with an accountability partner beside you.",
 };

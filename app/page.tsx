@@ -77,7 +77,7 @@ export default function Home() {
 
         {/* ── Bio ── */}
         <p className="font-sans font-medium text-[clamp(11px,3vw,18px)] leading-[1.7] md:leading-[36px] max-w-[963px] text-ink mb-[40px] uppercase">
-          Hello, I’m Victoria Morgan—a visual designer who brings ideas to life through branding, UI/UX, editorial,
+          Hello, I’m Oris Morgan—a visual designer who brings ideas to life through branding, UI/UX, editorial,
           and interactive design. I create bold, cohesive experiences and use front-end development to turn them into
           functional digital products.
         </p>
